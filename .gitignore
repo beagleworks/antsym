@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.work/
+ui/viewer.js
+ui/アリ日和.html
+*.log
+*.zip
+*.mp4
+__pycache__/
+.venv/
+.env
+.env.*
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db

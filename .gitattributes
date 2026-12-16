@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.woff2 binary
+/ui/assets/*-license.txt -text -whitespace
+/index.html linguist-generated=true
+/research/*.json linguist-generated=true
+/src/calibration*.js linguist-generated=true
+/src/measurements.js linguist-generated=true
+/src/inclines.js linguist-generated=true
+/src/rich3d.js linguist-generated=true
+/src/thermal3d.js linguist-generated=true

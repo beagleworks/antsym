@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#79d5ee">
+  <title>アリ日和 ─ 小さなコロニーの観察室</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="panels.css">
+  <link rel="stylesheet" href="notebook.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="nest-picker.css">
+</head>
+<body>
+  <main id="garden" aria-label="アリのコロニー">
+    <canvas id="world" width="720" height="420" tabindex="0" aria-label="地表と巣の断面。アリを選ぶと追跡します。キーボード操作は観察ボタンから個体を選べます。"></canvas>
+    <div id="hud">
+      <header>
+        <h1 id="brand"><span data-icon="brand" aria-hidden="true"></span><span class="sr">アリ日和</span></h1>
+        <section class="plate clock-bar" aria-label="日付と時間の操作">
+          <button id="time" class="when" data-tip="時間を進める" aria-label="現在の時刻と早送り">
+            <span id="day-icon" data-icon="sun"></span>
+            <span id="day">1日目</span><span id="clock" class="digital">10:00</span>
+          </button>
+          <i class="divide"></i>
+          <button class="playback" id="pause" aria-label="一時停止" data-tip="一時停止（Space）" data-icon="pause"></button>
+          <div class="speeds" aria-label="時間の速さ">
+            <button class="digital" data-speed="1" aria-pressed="true" aria-label="1倍速">1x</button>
+            <button class="digital" data-speed="5" aria-pressed="false" aria-label="5倍速">5x</button>
+            <button class="digital" data-speed="30" aria-pressed="false" aria-label="30倍速">30x</button>
+          </div>
+          <button class="playback" id="fast" data-tip="時間を進める" aria-label="長期観察と早送り" data-icon="skip"></button>
+        </section>
+        <nav class="utility" aria-label="ノートと設定">
+          <button id="notebook" class="plate chip" aria-label="観察ノートを開く"><span data-icon="book"></span><span>観察ノート</span></button>
+          <button id="sound" class="plate square" aria-label="音をオンにする" aria-pressed="false" data-tip="音をオンにする" data-icon="mute"></button>
+          <button id="settings" class="plate square" aria-label="設定と新しい巣" data-tip="設定と新しい巣" data-icon="gear"></button>
+        </nav>
+      </header>
+
+      <div id="top-notice" hidden></div>
+      <div id="reticle" hidden></div>
+      <button id="population" class="population" data-tip="コロニーの様子" aria-label="巣の様子を開く">
+        <span class="stat"><span data-icon="worker"></span><strong class="digital" id="workers">48</strong></span>
+        <span class="stat"><span data-icon="brood"></span><strong class="digital" id="young">33</strong></span>
+        <span class="stat"><span data-icon="honey"></span><strong class="digital" id="supply">66</strong></span>
+        <span data-icon="arrow"></span>
+      </button>
+      <div class="tool-wrap">
+        <section class="plate pop" hidden id="tool-panel" aria-label="観察の道具"></section>
+        <nav id="toolbar" class="plate toolbar" aria-label="観察の道具">
+          <button data-tool="inspect" aria-pressed="true" aria-label="観察するアリを選ぶ">
+            <span data-icon="inspect"></span><span>観察</span></button>
+          <button data-tool="food" aria-pressed="false">
+            <span data-icon="food"></span><span>エサを置く</span></button>
+          <button data-tool="trail" aria-pressed="false" aria-label="フェロモンと情報交換の表示">
+            <span data-icon="trail"></span><span>フェロモン</span></button>
+          <button data-tool="environment" aria-pressed="false" aria-label="環境を変える">
+            <span data-icon="environment"></span><span>環境</span></button>
+          <button data-tool="view" aria-pressed="false" aria-label="地表を真上から見る">
+            <span data-icon="meadow" id="view-icon"></span><span id="view-label">地表を見る</span></button>
+        </nav>
+      </div>
+
+      <div class="view-controls">
+        <div class="plate zoom" aria-label="表示倍率">
+          <button id="minus" data-icon="minus" data-tip="縮小" aria-label="縮小"></button>
+          <button id="scale" class="digital" data-tip="全体を表示" aria-label="全体を表示">1.0x</button>
+          <button id="plus" data-icon="plus" data-tip="拡大" aria-label="拡大"></button>
+        </div>
+        <button id="expand" class="plate square" data-icon="fit" data-tip="全画面表示" aria-label="全画面表示"></button>
+      </div>
+      <div id="scent-key" hidden></div>
+      <aside id="inspector" class="plate" hidden aria-label="観察中の個体"></aside>
+      <div id="hint" hidden role="status" aria-live="polite"></div>
+      <div id="tip" hidden aria-hidden="true"></div>
+    </div>
+    <button id="restore-ui" class="plate square" data-icon="fit" aria-label="操作を表示" hidden></button>
+  </main>
+  <dialog id="dialog" class="plate" aria-labelledby="dialog-title"></dialog>
+  <noscript>アリ日和の観察には JavaScript を有効にしてください。</noscript>
+  <script src="../src/measurements.js"></script>
+  <script src="../src/ecology.js"></script>
+  <script src="../src/nest-plans.js"></script>
+  <script src="../src/nest.js"></script>
+  <script src="../src/colony.js"></script>
+  <script src="../src/workers.js"></script>
+  <script src="../src/foraging.js"></script>
+  <script src="../src/pixels.js"></script>
+  <script src="../src/sprites.js"></script>
+  <script src="../src/meadow.js"></script>
+  <script src="../src/garden.js"></script>
+  <script src="../src/soil.js"></script>
+  <script src="../src/earth.js"></script>
+  <script src="../src/surface.js"></script>
+  <script src="../src/habitat.js"></script>
+  <script src="../src/icons.js"></script>
+  <script src="../src/calibration.js"></script>
+  <script src="../src/nature.js"></script>
+  <script src="../src/notebook.js"></script>
+  <script src="../src/sound.js"></script>
+  <script src="../src/ui.js"></script>
+  <script src="../src/nest-picker.js"></script>
+  <script src="../src/dialogs.js"></script>
+  <script src="../src/app.js"></script>
+</body>
+</html>

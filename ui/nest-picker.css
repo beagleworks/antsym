@@ -1,0 +1,87 @@
+/* The miniature is made from the very same coordinates as the nest. */
+#page button.plan-link{padding:2px 8px;min-width:66px;min-height:32px;background:#dae8d9;color:#254c36;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;border-radius:7px;text-decoration:underline;text-underline-offset:3px}
+#page button.plan-link:hover{background:#c7dfc7}
+#page button.plan-link:focus-visible{outline:2px solid #29553c;outline-offset:2px}
+#dialog.new-colony{width:min(736px,95vw);--forest:#345844;--outline:#cbd5c8;--mint:#e2ecdd;--soft:#516754}
+#dialog.new-colony .dialog-title{margin-bottom:16px}
+#dialog .nest-code{display:inline-block;float:right;font:500 13px/1.7 var(--font);margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+.plan-grid{display:grid;grid-template-columns:minmax(0,.90fr) minmax(0,1.1fr);gap:18px}
+.plan-grid .picker{display:flex;flex-direction:column;gap:9px;min-width:0;margin:0}
+.plan-grid .picker button{display:flex;align-items:center;justify-content:start;gap:12px;padding:11px 13px;flex:1;width:100%;font-size:15px;line-height:1.5;text-align:left}
+.plan-grid .picker button>span:last-child{min-width:0;display:block}
+.plan-grid .picker .icon{flex:none;width:28px;height:28px}
+#dialog .plan-grid .picker small{display:block;font-size:12.5px;line-height:1.6;font-weight:500;margin-top:3px;color:var(--muted);text-wrap:pretty}
+.plan{min-width:0;background:#f2f3ea;border:1px solid #d6dbd1;border-radius:15px;padding:12px 14px 11px}
+.plan-caption,.plan-line{display:flex;align-items:center;gap:6px}
+.plan-caption{justify-content:space-between;color:var(--forest);line-height:1.4;min-height:21px}
+.plan-caption b{font-size:14px;font-weight:650}
+#plan-stats{font-size:12px;color:var(--soft)}
+.plan-illustration{margin:9px 0 8px;border-radius:10px;background:#183430;overflow:hidden;aspect-ratio:720/306}
+.plan-illustration svg{display:block;width:100%;height:auto}
+.queen-mark{margin-right:auto;font-size:12px;color:var(--soft);display:inline-flex;align-items:center;gap:6px}
+.queen-mark:before{content:"";width:7px;height:7px;background:#f9da96;transform:rotate(45deg);border:2px solid #7d4130;border-radius:2px}
+#dialog .plan-line button{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:600 13px/1.3 var(--font);color:var(--forest);min-height:34px;padding:5px 10px;border:1px solid var(--outline);border-radius:9px;background:#fffff87a;white-space:nowrap}
+#dialog .plan-line button:not(:disabled):hover,#dialog .plan-line button[aria-pressed=true]{background:var(--mint);border-color:#86a48e}
+#dialog #plan-back{width:34px;padding:0}
+#dialog #plan-random{border-color:var(--forest);background:var(--forest);color:#fff9e9;padding-inline:13px}
+#dialog #plan-random:hover{background:#284636;color:#fff}
+.plan-line button:disabled{opacity:.4}
+.plan-code{border-top:1px solid #d9ddcf;margin-top:10px;padding-top:10px}
+.plan-code label{color:var(--soft);font-size:13px;font-weight:600;white-space:nowrap}
+#plan-number{font:600 16px/1.2 ui-monospace,Consolas,monospace;letter-spacing:.06em;color:#233b30;text-align:center;background:#fffef7;border:1px solid #b8c6b6;border-radius:8px;flex:1;min-width:0;width:85px;height:35px;padding:4px 3px}
+#dialog.new-colony #plan-help{font-size:12px;line-height:1.5;color:var(--soft);margin:7px 0 0;letter-spacing:0}
+#plan-number[aria-invalid=true]{border-color:#a84329}
+#dialog .plan:has(#plan-number[aria-invalid=true]) #plan-help{color:#9e3314}
+.plan-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.plan-options{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:16px}
+.plan-options label.section-title{display:flex;align-items:center;gap:14px;margin:0}
+.plan-options .switch{width:auto;padding:6px 0;gap:14px;border:0}
+#dialog.new-colony .caution{margin:12px 0 0;padding:9px 13px;font-size:12px;line-height:1.7}
+#dialog.new-colony .dialog-actions{margin-top:16px}
+#dialog.new-colony .dialog-actions button{min-height:43px}
+html:not([data-edition=arinoniwa]) #dialog.new-colony{--forest:#3a6145;--mint:#f6edc5;--outline:#ceb78a}
+html:not([data-edition=arinoniwa]) .plan{background:#fff1c8;border-color:#dab271;border-radius:6px}
+html:not([data-edition=arinoniwa]) .plan-code{border-color:#e3c683}
+html:not([data-edition=arinoniwa]) .plan-grid .picker button{flex:0 1 auto;min-height:100px}
+html:not([data-edition=arinoniwa]) .plan-grid .picker{justify-content:center}
+@media(max-width:690px){
+  #dialog.new-colony{width:min(455px,94vw)}
+  #dialog.new-colony .dialog-title{margin-bottom:11px}
+  #dialog.new-colony .dialog-inner{padding:14px 15px 16px}
+  .plan-grid{grid-template-columns:1fr;gap:11px}
+  #dialog.new-colony .plan-grid .picker{display:grid;gap:5px;grid-template-columns:repeat(3,minmax(0,1fr))}
+  html:not([data-edition=arinoniwa]) #dialog.new-colony .plan-grid .picker{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #dialog.new-colony .plan-grid .picker button{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:8px 2px;font-size:13px;min-height:58px;white-space:nowrap;line-height:1.4}
+  #dialog.new-colony .plan-grid .picker button .icon{height:21px;width:22px}
+  #dialog.new-colony .plan-grid .picker small{display:none}
+  .plan-grid .picker:after{content:attr(data-summary);grid-column:1/-1;font-size:12px;color:var(--muted);line-height:1.55;margin-top:3px}
+  .plan{padding:10px 12px}
+  .plan-illustration{margin:7px 0}
+  .plan-line{gap:5px}
+  #dialog .plan-line button{min-height:36px;padding:5px 9px}
+  .plan-options{gap:5px;margin-top:10px;font-size:13px}
+  .plan-options label.section-title,.plan-options .switch{gap:7px;font-size:13px}
+  .plan-options .switch{font-weight:500}
+  .plan-options label.section-title select{font-size:13px;padding:5px;min-height:36px}
+  #dialog.new-colony .caution{margin-top:8px}
+  #dialog.new-colony .dialog-actions{margin-top:11px}
+}
+@media(max-width:389px){
+  #dialog.new-colony .dialog-inner{padding:10px 10px 13px}
+  .plan{padding:9px}
+  #dialog.new-colony .plan-grid .picker button{font-size:12px;letter-spacing:0}
+  #dialog .plan-line button{padding-inline:6px;font-size:12px}
+  .plan-options{flex-direction:column;align-items:stretch}
+  .plan-options label.section-title,.plan-options .switch{justify-content:space-between;margin:0;min-height:32px}
+}
+@media(max-width:354px){
+  #dialog.new-colony .plan-grid .picker button{font-size:11px}
+  #dialog #plan-random{padding-inline:8px}
+  #dialog #plan-number{font-size:15px;letter-spacing:0}
+  .plan-code{gap:4px}
+  #dialog .plan-code button{padding:4px;font-size:11px}
+}
+@media(max-width:690px) and (max-height:735px),(min-width:691px) and (max-height:641px){
+  #dialog.new-colony .dialog-actions{position:sticky;bottom:0;z-index:2;background:var(--paper);box-shadow:0 -7px 9px var(--paper);padding:4px 0 8px}
+  #dialog.new-colony .dialog-body{scroll-padding-bottom:64px}
+}

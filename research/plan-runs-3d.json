@@ -1,0 +1,2016 @@
+{
+  "seed": 809394,
+  "temperature": 25,
+  "startTime": "08:00",
+  "runs": [
+    {
+      "start": "garden",
+      "layout": 0,
+      "links": 11,
+      "capacity": 17.726,
+      "depth": 17.81,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 113,
+          "dug": 29,
+          "sharing": 137,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.81
+        },
+        {
+          "day": 7,
+          "rooms": 11,
+          "workers": 53,
+          "loads": 330,
+          "dug": 46,
+          "sharing": 359,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.81
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 59,
+          "loads": 654,
+          "dug": 71,
+          "sharing": 689,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.81
+        },
+        {
+          "day": 30,
+          "rooms": 18,
+          "workers": 72,
+          "loads": 1480,
+          "dug": 137,
+          "sharing": 1446,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.81
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 43661,
+      "links": 11,
+      "capacity": 17.142,
+      "depth": 20.26,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 11,
+          "workers": 48,
+          "loads": 120,
+          "dug": 37,
+          "sharing": 129,
+          "dead": 0,
+          "closed": false,
+          "depth": 20.26
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 52,
+          "loads": 345,
+          "dug": 51,
+          "sharing": 366,
+          "dead": 1,
+          "closed": false,
+          "depth": 20.26
+        },
+        {
+          "day": 14,
+          "rooms": 14,
+          "workers": 58,
+          "loads": 645,
+          "dug": 74,
+          "sharing": 679,
+          "dead": 1,
+          "closed": false,
+          "depth": 20.26
+        },
+        {
+          "day": 30,
+          "rooms": 17,
+          "workers": 71,
+          "loads": 1481,
+          "dug": 139,
+          "sharing": 1533,
+          "dead": 1,
+          "closed": false,
+          "depth": 20.44
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 87322,
+      "links": 10,
+      "capacity": 16.412,
+      "depth": 16.93,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 114,
+          "dug": 42,
+          "sharing": 156,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.12
+        },
+        {
+          "day": 7,
+          "rooms": 11,
+          "workers": 53,
+          "loads": 348,
+          "dug": 73,
+          "sharing": 395,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.37
+        },
+        {
+          "day": 14,
+          "rooms": 11,
+          "workers": 59,
+          "loads": 655,
+          "dug": 100,
+          "sharing": 721,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.07
+        },
+        {
+          "day": 30,
+          "rooms": 15,
+          "workers": 72,
+          "loads": 1474,
+          "dug": 165,
+          "sharing": 1580,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.07
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 130983,
+      "links": 11,
+      "capacity": 16.905,
+      "depth": 19.46,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 114,
+          "dug": 38,
+          "sharing": 135,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.46
+        },
+        {
+          "day": 7,
+          "rooms": 11,
+          "workers": 52,
+          "loads": 325,
+          "dug": 55,
+          "sharing": 348,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.46
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 58,
+          "loads": 627,
+          "dug": 78,
+          "sharing": 614,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.46
+        },
+        {
+          "day": 30,
+          "rooms": 18,
+          "workers": 70,
+          "loads": 1426,
+          "dug": 145,
+          "sharing": 1358,
+          "dead": 2,
+          "closed": false,
+          "depth": 19.46
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 174644,
+      "links": 10,
+      "capacity": 16.267,
+      "depth": 18.19,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 12,
+          "workers": 48,
+          "loads": 121,
+          "dug": 52,
+          "sharing": 168,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.19
+        },
+        {
+          "day": 7,
+          "rooms": 13,
+          "workers": 53,
+          "loads": 362,
+          "dug": 72,
+          "sharing": 474,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.19
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 58,
+          "loads": 664,
+          "dug": 84,
+          "sharing": 887,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.19
+        },
+        {
+          "day": 30,
+          "rooms": 17,
+          "workers": 69,
+          "loads": 1470,
+          "dug": 148,
+          "sharing": 1817,
+          "dead": 3,
+          "closed": false,
+          "depth": 18.19
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 218305,
+      "links": 11,
+      "capacity": 17.115,
+      "depth": 17.34,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 115,
+          "dug": 43,
+          "sharing": 138,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.34
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 53,
+          "loads": 342,
+          "dug": 66,
+          "sharing": 372,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.34
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 59,
+          "loads": 648,
+          "dug": 91,
+          "sharing": 693,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.83
+        },
+        {
+          "day": 30,
+          "rooms": 17,
+          "workers": 70,
+          "loads": 1460,
+          "dug": 151,
+          "sharing": 1664,
+          "dead": 2,
+          "closed": false,
+          "depth": 18.83
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 261966,
+      "links": 12,
+      "capacity": 17.645,
+      "depth": 18.7,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 115,
+          "dug": 35,
+          "sharing": 125,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.74
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 53,
+          "loads": 325,
+          "dug": 58,
+          "sharing": 383,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.74
+        },
+        {
+          "day": 14,
+          "rooms": 14,
+          "workers": 59,
+          "loads": 631,
+          "dug": 78,
+          "sharing": 740,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.93
+        },
+        {
+          "day": 30,
+          "rooms": 18,
+          "workers": 72,
+          "loads": 1468,
+          "dug": 141,
+          "sharing": 1625,
+          "dead": 0,
+          "closed": false,
+          "depth": 20.09
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 305627,
+      "links": 12,
+      "capacity": 17.644,
+      "depth": 17.34,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 117,
+          "dug": 33,
+          "sharing": 157,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.34
+        },
+        {
+          "day": 7,
+          "rooms": 11,
+          "workers": 53,
+          "loads": 334,
+          "dug": 49,
+          "sharing": 442,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.34
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 59,
+          "loads": 642,
+          "dug": 77,
+          "sharing": 759,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.66
+        },
+        {
+          "day": 30,
+          "rooms": 17,
+          "workers": 72,
+          "loads": 1477,
+          "dug": 145,
+          "sharing": 1515,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.66
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 349288,
+      "links": 9,
+      "capacity": 15.89,
+      "depth": 16.98,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 11,
+          "workers": 48,
+          "loads": 112,
+          "dug": 53,
+          "sharing": 147,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.06
+        },
+        {
+          "day": 7,
+          "rooms": 11,
+          "workers": 52,
+          "loads": 331,
+          "dug": 64,
+          "sharing": 486,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.06
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 58,
+          "loads": 624,
+          "dug": 97,
+          "sharing": 910,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.06
+        },
+        {
+          "day": 30,
+          "rooms": 16,
+          "workers": 71,
+          "loads": 1442,
+          "dug": 151,
+          "sharing": 1878,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.89
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 392949,
+      "links": 10,
+      "capacity": 16.969,
+      "depth": 17.86,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 118,
+          "dug": 38,
+          "sharing": 128,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.97
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 53,
+          "loads": 334,
+          "dug": 62,
+          "sharing": 346,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.97
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 58,
+          "loads": 628,
+          "dug": 79,
+          "sharing": 639,
+          "dead": 1,
+          "closed": false,
+          "depth": 17.97
+        },
+        {
+          "day": 30,
+          "rooms": 17,
+          "workers": 70,
+          "loads": 1451,
+          "dug": 146,
+          "sharing": 1439,
+          "dead": 2,
+          "closed": false,
+          "depth": 17.97
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 436610,
+      "links": 11,
+      "capacity": 16.627,
+      "depth": 18.58,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 11,
+          "workers": 48,
+          "loads": 108,
+          "dug": 45,
+          "sharing": 153,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.87
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 52,
+          "loads": 334,
+          "dug": 56,
+          "sharing": 467,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.87
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 58,
+          "loads": 636,
+          "dug": 84,
+          "sharing": 844,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.87
+        },
+        {
+          "day": 30,
+          "rooms": 17,
+          "workers": 71,
+          "loads": 1458,
+          "dug": 147,
+          "sharing": 1908,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.87
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 480271,
+      "links": 12,
+      "capacity": 16.822,
+      "depth": 17.41,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 11,
+          "workers": 48,
+          "loads": 115,
+          "dug": 35,
+          "sharing": 145,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.68
+        },
+        {
+          "day": 7,
+          "rooms": 13,
+          "workers": 53,
+          "loads": 331,
+          "dug": 56,
+          "sharing": 401,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.68
+        },
+        {
+          "day": 14,
+          "rooms": 14,
+          "workers": 58,
+          "loads": 633,
+          "dug": 76,
+          "sharing": 738,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.68
+        },
+        {
+          "day": 30,
+          "rooms": 17,
+          "workers": 71,
+          "loads": 1463,
+          "dug": 145,
+          "sharing": 1556,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.68
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 523932,
+      "links": 12,
+      "capacity": 18.633,
+      "depth": 19.62,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 120,
+          "dug": 25,
+          "sharing": 194,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.62
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 53,
+          "loads": 334,
+          "dug": 47,
+          "sharing": 557,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.62
+        },
+        {
+          "day": 14,
+          "rooms": 14,
+          "workers": 59,
+          "loads": 640,
+          "dug": 66,
+          "sharing": 1052,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.62
+        },
+        {
+          "day": 30,
+          "rooms": 16,
+          "workers": 72,
+          "loads": 1466,
+          "dug": 125,
+          "sharing": 2328,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.62
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 567593,
+      "links": 11,
+      "capacity": 17.222,
+      "depth": 19.43,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 11,
+          "workers": 48,
+          "loads": 122,
+          "dug": 39,
+          "sharing": 160,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.43
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 52,
+          "loads": 356,
+          "dug": 53,
+          "sharing": 434,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.43
+        },
+        {
+          "day": 14,
+          "rooms": 14,
+          "workers": 58,
+          "loads": 661,
+          "dug": 75,
+          "sharing": 731,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.43
+        },
+        {
+          "day": 30,
+          "rooms": 18,
+          "workers": 70,
+          "loads": 1483,
+          "dug": 135,
+          "sharing": 1668,
+          "dead": 2,
+          "closed": false,
+          "depth": 19.43
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 611254,
+      "links": 11,
+      "capacity": 16.849,
+      "depth": 19.5,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 11,
+          "workers": 48,
+          "loads": 121,
+          "dug": 43,
+          "sharing": 167,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.5
+        },
+        {
+          "day": 7,
+          "rooms": 12,
+          "workers": 53,
+          "loads": 336,
+          "dug": 59,
+          "sharing": 407,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.5
+        },
+        {
+          "day": 14,
+          "rooms": 13,
+          "workers": 58,
+          "loads": 644,
+          "dug": 76,
+          "sharing": 701,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.5
+        },
+        {
+          "day": 30,
+          "rooms": 16,
+          "workers": 71,
+          "loads": 1461,
+          "dug": 139,
+          "sharing": 1549,
+          "dead": 1,
+          "closed": false,
+          "depth": 19.5
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 654915,
+      "links": 9,
+      "capacity": 16.451,
+      "depth": 15.85,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 11,
+          "workers": 48,
+          "loads": 118,
+          "dug": 43,
+          "sharing": 119,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.36
+        },
+        {
+          "day": 7,
+          "rooms": 13,
+          "workers": 53,
+          "loads": 337,
+          "dug": 71,
+          "sharing": 378,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.36
+        },
+        {
+          "day": 14,
+          "rooms": 15,
+          "workers": 59,
+          "loads": 641,
+          "dug": 102,
+          "sharing": 669,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.36
+        },
+        {
+          "day": 30,
+          "rooms": 18,
+          "workers": 72,
+          "loads": 1481,
+          "dug": 157,
+          "sharing": 1525,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.36
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 698576,
+      "links": 11,
+      "capacity": 17.057,
+      "depth": 18.05,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 10,
+          "workers": 48,
+          "loads": 107,
+          "dug": 35,
+          "sharing": 155,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.67
+        },
+        {
+          "day": 7,
+          "rooms": 11,
+          "workers": 53,
+          "loads": 354,
+          "dug": 56,
+          "sharing": 425,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.67
+        },
+        {
+          "day": 14,
+          "rooms": 12,
+          "workers": 59,
+          "loads": 664,
+          "dug": 76,
+          "sharing": 792,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.67
+        },
+        {
+          "day": 30,
+          "rooms": 16,
+          "workers": 72,
+          "loads": 1492,
+          "dug": 144,
+          "sharing": 1767,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.67
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 742237,
+      "links": 10,
+      "capacity": 16.089,
+      "depth": 16.38,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 12,
+          "workers": 48,
+          "loads": 113,
+          "dug": 52,
+          "sharing": 194,
+          "dead": 0,
+          "closed": false,
+          "depth": 16.38
+        },
+        {
+          "day": 7,
+          "rooms": 13,
+          "workers": 53,
+          "loads": 351,
+          "dug": 69,
+          "sharing": 605,
+          "dead": 0,
+          "closed": false,
+          "depth": 16.38
+        },
+        {
+          "day": 14,
+          "rooms": 14,
+          "workers": 59,
+          "loads": 650,
+          "dug": 90,
+          "sharing": 1131,
+          "dead": 0,
+          "closed": false,
+          "depth": 16.5
+        },
+        {
+          "day": 30,
+          "rooms": 16,
+          "workers": 72,
+          "loads": 1470,
+          "dug": 157,
+          "sharing": 2503,
+          "dead": 0,
+          "closed": false,
+          "depth": 16.95
+        }
+      ]
+    },
+    {
+      "start": "garden",
+      "layout": 785898,
+      "links": 12,
+      "capacity": 17.517,
+      "depth": 18.57,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 9,
+          "workers": 48,
+          "loads": 116,
+          "dug": 28,
+          "sharing": 153,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.57
+        },
+        {
+          "day": 7,
+          "rooms": 10,
+          "workers": 53,
+          "loads": 343,
+          "dug": 51,
+          "sharing": 408,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.57
+        },
+        {
+          "day": 14,
+          "rooms": 11,
+          "workers": 59,
+          "loads": 651,
+          "dug": 69,
+          "sharing": 744,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.57
+        },
+        {
+          "day": 30,
+          "rooms": 12,
+          "workers": 70,
+          "loads": 1453,
+          "dug": 123,
+          "sharing": 1570,
+          "dead": 2,
+          "closed": false,
+          "depth": 18.57
+        }
+      ]
+    },
+    {
+      "start": "founder",
+      "layout": 0,
+      "links": 0,
+      "capacity": 0.693,
+      "depth": 10.64,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.64
+        },
+        {
+          "day": 7,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.64
+        },
+        {
+          "day": 14,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.64
+        },
+        {
+          "day": 30,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.64
+        },
+        {
+          "day": 40,
+          "rooms": 1,
+          "workers": 1,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.64
+        },
+        {
+          "day": 49,
+          "rooms": 6,
+          "workers": 19,
+          "loads": 100,
+          "dug": 65,
+          "sharing": 75,
+          "dead": 0,
+          "closed": false,
+          "depth": 16.51
+        }
+      ]
+    },
+    {
+      "start": "founder",
+      "layout": 43661,
+      "links": 0,
+      "capacity": 0.702,
+      "depth": 8.73,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 8.73
+        },
+        {
+          "day": 7,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 8.73
+        },
+        {
+          "day": 14,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 8.73
+        },
+        {
+          "day": 30,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 8.73
+        },
+        {
+          "day": 40,
+          "rooms": 1,
+          "workers": 1,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 8.73
+        },
+        {
+          "day": 49,
+          "rooms": 6,
+          "workers": 19,
+          "loads": 96,
+          "dug": 68,
+          "sharing": 124,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.73
+        }
+      ]
+    },
+    {
+      "start": "founder",
+      "layout": 87322,
+      "links": 0,
+      "capacity": 0.68,
+      "depth": 12.55,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 12.55
+        },
+        {
+          "day": 7,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 12.55
+        },
+        {
+          "day": 14,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 12.55
+        },
+        {
+          "day": 30,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 12.55
+        },
+        {
+          "day": 40,
+          "rooms": 1,
+          "workers": 1,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 12.55
+        },
+        {
+          "day": 49,
+          "rooms": 5,
+          "workers": 19,
+          "loads": 102,
+          "dug": 65,
+          "sharing": 77,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.83
+        }
+      ]
+    },
+    {
+      "start": "founder",
+      "layout": 130983,
+      "links": 0,
+      "capacity": 0.72,
+      "depth": 9.59,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 9.59
+        },
+        {
+          "day": 7,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 9.59
+        },
+        {
+          "day": 14,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 9.59
+        },
+        {
+          "day": 30,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 9.59
+        },
+        {
+          "day": 40,
+          "rooms": 1,
+          "workers": 1,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 9.59
+        },
+        {
+          "day": 49,
+          "rooms": 6,
+          "workers": 18,
+          "loads": 104,
+          "dug": 75,
+          "sharing": 84,
+          "dead": 1,
+          "closed": false,
+          "depth": 16.72
+        }
+      ]
+    },
+    {
+      "start": "founder",
+      "layout": 174644,
+      "links": 0,
+      "capacity": 0.727,
+      "depth": 11.34,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.34
+        },
+        {
+          "day": 7,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.34
+        },
+        {
+          "day": 14,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.34
+        },
+        {
+          "day": 30,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.34
+        },
+        {
+          "day": 40,
+          "rooms": 1,
+          "workers": 1,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.34
+        },
+        {
+          "day": 49,
+          "rooms": 6,
+          "workers": 19,
+          "loads": 93,
+          "dug": 67,
+          "sharing": 103,
+          "dead": 0,
+          "closed": false,
+          "depth": 16.71
+        }
+      ]
+    },
+    {
+      "start": "founder",
+      "layout": 218305,
+      "links": 0,
+      "capacity": 0.729,
+      "depth": 11.04,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.04
+        },
+        {
+          "day": 7,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.04
+        },
+        {
+          "day": 14,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.04
+        },
+        {
+          "day": 30,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.04
+        },
+        {
+          "day": 40,
+          "rooms": 1,
+          "workers": 1,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 11.04
+        },
+        {
+          "day": 49,
+          "rooms": 5,
+          "workers": 19,
+          "loads": 111,
+          "dug": 64,
+          "sharing": 89,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.43
+        }
+      ]
+    },
+    {
+      "start": "founder",
+      "layout": 261966,
+      "links": 0,
+      "capacity": 0.658,
+      "depth": 10.43,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.43
+        },
+        {
+          "day": 7,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.43
+        },
+        {
+          "day": 14,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.43
+        },
+        {
+          "day": 30,
+          "rooms": 1,
+          "workers": 0,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.43
+        },
+        {
+          "day": 40,
+          "rooms": 1,
+          "workers": 1,
+          "loads": 0,
+          "dug": 0,
+          "sharing": 0,
+          "dead": 0,
+          "closed": true,
+          "depth": 10.43
+        },
+        {
+          "day": 49,
+          "rooms": 6,
+          "workers": 19,
+          "loads": 88,
+          "dug": 68,
+          "sharing": 69,
+          "dead": 0,
+          "closed": false,
+          "depth": 19.76
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 0,
+      "links": 1,
+      "capacity": 2.35,
+      "depth": 11,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 18,
+          "dug": 56,
+          "sharing": 24,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.58
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 124,
+          "dug": 56,
+          "sharing": 206,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.58
+        },
+        {
+          "day": 14,
+          "rooms": 6,
+          "workers": 17,
+          "loads": 228,
+          "dug": 66,
+          "sharing": 339,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.58
+        },
+        {
+          "day": 30,
+          "rooms": 8,
+          "workers": 22,
+          "loads": 529,
+          "dug": 88,
+          "sharing": 611,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.58
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 43661,
+      "links": 1,
+      "capacity": 2.333,
+      "depth": 9.09,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 4,
+          "workers": 16,
+          "loads": 20,
+          "dug": 51,
+          "sharing": 15,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.73
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 122,
+          "dug": 62,
+          "sharing": 85,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.73
+        },
+        {
+          "day": 14,
+          "rooms": 6,
+          "workers": 17,
+          "loads": 219,
+          "dug": 71,
+          "sharing": 135,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.73
+        },
+        {
+          "day": 30,
+          "rooms": 8,
+          "workers": 22,
+          "loads": 508,
+          "dug": 96,
+          "sharing": 325,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.83
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 87322,
+      "links": 1,
+      "capacity": 2.384,
+      "depth": 12.91,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 4,
+          "workers": 16,
+          "loads": 22,
+          "dug": 38,
+          "sharing": 34,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.25
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 126,
+          "dug": 48,
+          "sharing": 172,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.25
+        },
+        {
+          "day": 14,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 227,
+          "dug": 48,
+          "sharing": 314,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.25
+        },
+        {
+          "day": 30,
+          "rooms": 8,
+          "workers": 21,
+          "loads": 514,
+          "dug": 76,
+          "sharing": 523,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.25
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 130983,
+      "links": 1,
+      "capacity": 2.417,
+      "depth": 9.95,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 4,
+          "workers": 16,
+          "loads": 19,
+          "dug": 49,
+          "sharing": 17,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.46
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 119,
+          "dug": 63,
+          "sharing": 77,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.46
+        },
+        {
+          "day": 14,
+          "rooms": 5,
+          "workers": 17,
+          "loads": 225,
+          "dug": 63,
+          "sharing": 135,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.46
+        },
+        {
+          "day": 30,
+          "rooms": 8,
+          "workers": 22,
+          "loads": 513,
+          "dug": 92,
+          "sharing": 333,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.46
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 174644,
+      "links": 1,
+      "capacity": 2.478,
+      "depth": 11.72,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 4,
+          "workers": 16,
+          "loads": 25,
+          "dug": 39,
+          "sharing": 36,
+          "dead": 0,
+          "closed": false,
+          "depth": 21.14
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 15,
+          "loads": 115,
+          "dug": 49,
+          "sharing": 176,
+          "dead": 1,
+          "closed": false,
+          "depth": 21.14
+        },
+        {
+          "day": 14,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 217,
+          "dug": 49,
+          "sharing": 313,
+          "dead": 1,
+          "closed": false,
+          "depth": 21.14
+        },
+        {
+          "day": 30,
+          "rooms": 6,
+          "workers": 21,
+          "loads": 497,
+          "dug": 75,
+          "sharing": 692,
+          "dead": 1,
+          "closed": false,
+          "depth": 21.14
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 218305,
+      "links": 1,
+      "capacity": 2.492,
+      "depth": 11.4,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 4,
+          "workers": 16,
+          "loads": 11,
+          "dug": 43,
+          "sharing": 20,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.62
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 14,
+          "loads": 111,
+          "dug": 53,
+          "sharing": 160,
+          "dead": 2,
+          "closed": false,
+          "depth": 17.62
+        },
+        {
+          "day": 14,
+          "rooms": 5,
+          "workers": 15,
+          "loads": 204,
+          "dug": 53,
+          "sharing": 290,
+          "dead": 2,
+          "closed": false,
+          "depth": 17.62
+        },
+        {
+          "day": 30,
+          "rooms": 7,
+          "workers": 20,
+          "loads": 474,
+          "dug": 83,
+          "sharing": 665,
+          "dead": 2,
+          "closed": false,
+          "depth": 17.62
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 261966,
+      "links": 1,
+      "capacity": 2.244,
+      "depth": 10.81,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 9,
+          "dug": 53,
+          "sharing": 14,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.99
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 125,
+          "dug": 54,
+          "sharing": 213,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.99
+        },
+        {
+          "day": 14,
+          "rooms": 6,
+          "workers": 17,
+          "loads": 224,
+          "dug": 64,
+          "sharing": 355,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.99
+        },
+        {
+          "day": 30,
+          "rooms": 7,
+          "workers": 22,
+          "loads": 506,
+          "dug": 78,
+          "sharing": 755,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.99
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 305627,
+      "links": 1,
+      "capacity": 2.377,
+      "depth": 11.61,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 4,
+          "workers": 16,
+          "loads": 12,
+          "dug": 44,
+          "sharing": 15,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.62
+        },
+        {
+          "day": 7,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 129,
+          "dug": 55,
+          "sharing": 190,
+          "dead": 0,
+          "closed": false,
+          "depth": 18.62
+        },
+        {
+          "day": 14,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 225,
+          "dug": 55,
+          "sharing": 348,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.62
+        },
+        {
+          "day": 30,
+          "rooms": 7,
+          "workers": 21,
+          "loads": 508,
+          "dug": 80,
+          "sharing": 530,
+          "dead": 1,
+          "closed": false,
+          "depth": 18.62
+        }
+      ]
+    },
+    {
+      "start": "young",
+      "layout": 349288,
+      "links": 1,
+      "capacity": 2.3,
+      "depth": 9.33,
+      "periods": [
+        {
+          "day": 1,
+          "rooms": 5,
+          "workers": 16,
+          "loads": 21,
+          "dug": 42,
+          "sharing": 22,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.11
+        },
+        {
+          "day": 7,
+          "rooms": 6,
+          "workers": 16,
+          "loads": 120,
+          "dug": 57,
+          "sharing": 84,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.11
+        },
+        {
+          "day": 14,
+          "rooms": 6,
+          "workers": 17,
+          "loads": 221,
+          "dug": 57,
+          "sharing": 154,
+          "dead": 0,
+          "closed": false,
+          "depth": 17.11
+        },
+        {
+          "day": 30,
+          "rooms": 8,
+          "workers": 21,
+          "loads": 510,
+          "dug": 84,
+          "sharing": 332,
+          "dead": 1,
+          "closed": false,
+          "depth": 17.23
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ja" data-edition="arinoniwa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101e1b">
+<meta name="description" content="ケアリ属 Lasius niger の暮らしを、地表・断面・透視でたどる3Dコロニーシミュレーター。">
+<title>蟻の庭　Lasius niger の立体観察室</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../spatial/base.css">
+<link rel="stylesheet" href="notebook.css">
+<link rel="stylesheet" href="../spatial/reader.css">
+<link rel="stylesheet" href="../spatial/narrow.css">
+<link rel="stylesheet" href="nest-picker.css">
+</head>
+<body>
+<main id="garden" aria-label="蟻の庭　アリのコロニーの立体模型">
+  <canvas id="world" tabindex="0" aria-label="アリの立体標本。ドラッグで回転、ホイールで拡大。個体をクリックして追跡"></canvas>
+  <canvas id="traces" aria-hidden="true"></canvas>
+  <div id="hud">
+    <header>
+      <h1 id="brand">
+        <svg id="seal" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" stroke-width="1.1" opacity=".74" stroke-dasharray="44 2 44 2 44 2 44 2"/>
+          <g id="seal-sign" transform="translate(9 9) scale(1.91)"></g>
+        </svg>
+        <span class="brandtype"><strong>蟻の庭</strong><small lang="la">Lasius niger</small></span>
+      </h1>
+      <section class="clock-bar glass" aria-label="時間の操作">
+        <button id="time" aria-label="現在の時刻と早送り" data-tip="時間を進める">
+          <span id="day-icon" data-icon="sun"></span><span id="day">1日目</span><time id="clock">10:00</time>
+        </button>
+        <i class="rule"></i>
+        <button id="pause" aria-label="一時停止" data-tip="一時停止" data-icon="pause"></button>
+        <div class="speeds">
+          <button data-speed="1" aria-pressed="true" aria-label="1倍速">1×</button>
+          <button data-speed="5" aria-pressed="false" aria-label="5倍速">5×</button>
+          <button data-speed="30" aria-pressed="false" aria-label="30倍速">30×</button>
+          <button id="fast" aria-pressed="false" data-icon="skip" aria-label="長期観察と早送り" data-tip="日数を指定・120倍速"></button>
+        </div>
+      </section>
+      <nav class="utility" aria-label="資料と設定">
+        <div id="appearance" class="glass" role="group" aria-label="個体の表示">
+          <button id="look-arrow" type="button" aria-pressed="true" aria-keyshortcuts="B"><span data-icon="paper"></span>矢印</button>
+          <button id="look-body" type="button" aria-pressed="false" aria-keyshortcuts="B"><span data-icon="lens"></span><span id="body-name">リアル</span></button>
+        </div>
+        <button id="form" type="button" class="glass" aria-label="リアルなアリに切り替える" aria-keyshortcuts="B"><span data-icon="swap"></span><span id="form-text">リアル</span></button>
+        <button id="notebook" aria-label="観察ノートを開く" data-tip="記録・生態と文献　N"><span data-icon="book"></span><span>観察ノート</span></button>
+        <button id="sound" aria-label="音をオンにする" aria-pressed="false" data-tip="音をオンにする" data-icon="mute"></button>
+        <button id="settings" aria-label="設定と新しい巣" data-tip="設定・新しい巣" data-icon="gear"></button>
+      </nav>
+    </header>
+    <div id="top-notice" class="glass" hidden></div>
+    <div id="scent-key" class="glass" hidden></div>
+    <section id="section-tools" class="glass" aria-label="立体巣を調べる" hidden>
+      <button id="dig-view" data-tip="掘削の先端に移動　D"><span data-icon="soil"></span><span id="dig-label">掘削点へ</span></button>
+      <i class="rule"></i>
+      <label id="slice-label" for="slice">奥行き</label>
+      <input type="range" id="slice" aria-label="手前の層を隠す" min="-110" max="86" step="1" value="86">
+      <button id="full-depth" data-tip="手前の層を戻す" aria-label="奥行きの表示をすべて戻す"><span id="slice-value">全層</span><span data-icon="reset"></span></button>
+      <i class="rule"></i>
+      <button id="rewind" aria-label="掘削の履歴を再生" data-tip="掘った順に見返す"><span data-icon="clock"></span><span>履歴</span></button>
+    </section>
+    <section id="replay" aria-label="立体巣の履歴" hidden>
+      <div class="past-title">
+          <h2 id="past-title">巣のあゆみ</h2>
+          <div id="dig-key">掘削の記録を作業順に表示。<br>休止時間を省き、巣の形だけをたどります。</div>
+          <div id="walk-key" hidden>今の巣に重ねた歩行の記録<br><i></i>地表　<i></i>巣の中</div>
+      </div>
+      <button id="replay-close" class="glass" aria-label="記録を閉じて今の巣に戻る"><span data-icon="reset"></span>今の巣へ</button>
+      <div class="past-player glass">
+        <div class="past-info"><time id="past-at"></time><span id="past-state"></span><span id="past-worker"></span></div>
+        <div class="past-tray">
+          <button id="replay-play" data-icon="play" aria-label="掘削の記録を再生"></button>
+          <input type="range" min="0" step="1" id="strokes" aria-label="掘削の記録をたどる">
+        </div>
+      </div>
+    </section>
+    <div class="lower">
+      <button id="population" aria-label="働きアリと子、食料の記録" data-tip="コロニーの状態">
+        <span><span data-icon="worker"></span><b id="workers">48</b><small>働きアリ</small></span>
+        <span><span data-icon="brood"></span><b id="young">33</b><small>卵・幼虫・蛹</small></span>
+        <span><span data-icon="honey"></span><b id="supply">66</b><small>食料</small></span>
+      </button>
+      <div id="dock" class="glass">
+        <section id="tool-panel" class="pop" hidden aria-label="観察の道具"></section>
+        <nav id="toolbar" aria-label="観察の道具">
+          <button data-tool="inspect" aria-label="観察するアリを選ぶ"><span data-icon="inspect"></span><span>個体観察</span></button>
+          <button data-tool="food" aria-label="餌を置く"><span data-icon="food"></span><span>餌を置く</span></button>
+          <button data-tool="trail" aria-label="フェロモンと情報交換を表示"><span data-icon="trail"></span><span>フェロモン</span></button>
+          <button data-tool="environment" aria-label="環境を変える"><span data-icon="environment"></span><span>環境</span></button>
+        </nav>
+        <i class="rule"></i>
+        <nav id="views" aria-label="視点を選ぶ">
+          <button data-mode="nest" aria-label="断面" aria-pressed="true" data-tip="巣の断面に戻る　V"><span data-icon="nest"></span><span>断面</span></button>
+          <button data-mode="surface" aria-label="地表" aria-pressed="false" data-tip="地表を上から見る　V"><span data-icon="surface"></span><span>地表</span></button>
+          <button data-mode="xray" aria-label="透視" aria-pressed="false" data-tip="巣を透かして観察　X"><span data-icon="xray"></span><span>透視</span></button>
+        </nav>
+      </div>
+      <nav id="view-controls" aria-label="カメラ">
+        <div class="gesture"><span data-icon="orbit"></span><span>ドラッグで回転</span></div>
+        <div class="zoom">
+          <button id="minus" data-icon="minus" aria-label="縮小" data-tip="縮小"></button>
+          <button id="scale" aria-label="視点を戻す" data-tip="視点を戻す　0">1.0×</button>
+          <button id="plus" data-icon="plus" aria-label="拡大" data-tip="拡大"></button>
+          <i class="rule"></i>
+          <button id="rotate" data-icon="compass" aria-label="ゆっくり回転する" data-tip="ゆっくり回転する　R" aria-pressed="false"></button>
+          <button id="expand" aria-label="全画面表示" data-tip="全画面表示" data-icon="fit"></button>
+        </div>
+      </nav>
+    </div>
+    <aside id="inspector" class="plate" hidden aria-label="個体と地形の情報"></aside>
+    <div id="hint" role="status" aria-live="polite" hidden></div>
+    <div id="tip" hidden aria-hidden="true"></div>
+  </div>
+  <button id="restore-ui" class="glass" aria-label="操作を表示" data-icon="fit" hidden></button>
+  <section id="fallback" hidden>
+    <h2>蟻の庭</h2><p id="trouble">この立体模型には WebGL 2 が必要です。ブラウザのグラフィック機能を有効にしてから、もう一度開いてください。</p>
+    <button id="reload">再読み込み</button><button id="original">ドット絵版で観察する</button>
+  </section>
+</main>
+<dialog id="dialog" class="plate" aria-labelledby="dialog-title"></dialog>
+<noscript>観察を始めるには JavaScript を有効にしてください。</noscript>
+<script type="text/plain" id="third-party"></script>
+<script src="viewer.js"></script>
+</body>
+</html>

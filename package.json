@@ -1,0 +1,44 @@
+{
+  "name": "antsym",
+  "version": "1.0.0",
+  "private": true,
+  "description": "蟻の庭 | Lasius niger の行動と巣づくりを観察する3Dシミュレーター",
+  "homepage": "https://beagleworks.github.io/antsym/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beagleworks/antsym.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "esbuild": false
+  },
+  "scripts": {
+    "observe": "node examples/first-trip.cjs",
+    "build": "node tools/build.mjs",
+    "build:check": "node tools/build.mjs --check",
+    "test": "node --test tests/model.test.cjs tests3d/model.test.cjs",
+    "test:plans": "node tests/plans.cjs --3d && node tests/plans.cjs",
+    "test:stress": "node tests/stress.cjs",
+    "test:stress:3d": "node tests/stress.cjs --3d",
+    "test:starts": "node tests3d/starts.cjs",
+    "test:integrity": "node tests3d/integrity.cjs",
+    "test:3d": "node tests3d/check.cjs",
+    "test:2d": "node tests/browser.cjs",
+    "test:browser": "npm run test:starts && npm run test:3d && npm run test:2d && npm run test:integrity",
+    "check": "npm test && npm run test:plans && npm run build:check",
+    "validate": "node tools/validate.cjs",
+    "validate:3d": "node tools/validate.cjs --3d",
+    "validate:plans": "node tools/plan-study.cjs",
+    "validate:thermal": "node tools/thermal.cjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.2",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11",
+    "playwright": "1.62.1"
+  }
+}

@@ -40,3 +40,22 @@
 
 - 3D表示には WebGL 2 を使います。利用できない環境では、起動画面の **ドット絵版で観察する** から平面版を開けます。
 - オフラインで観察するには、[index.html](./index.html) をダウンロードしてブラウザで開いてください。シミュレーターと観察ノートはこの1ファイルに収めています。
+
+## ソースから動かす
+
+公開用の [index.html](index.html) はビルド済みです。アリの行動を変えてみたい方は、[コロニーの時間を進める処理](src/colony.js)、[働きアリの分業](src/workers.js)、[採餌と道しるべ](src/foraging.js)、[地中の掘削](src/excavation.js) から読めます。
+
+Node.js と npm を使ってリポジトリのルートで実行します。
+
+```sh
+npm ci
+npm run observe
+npm test
+npm run build
+```
+
+`npm run observe` では、[働きアリ8番が初めて土を運ぶまで](examples/first-trip.cjs)を、ブラウザを開かずに追えます。`npm run build` はドット絵版も含めて `index.html` を作り直します。公開版と手元のソースが一致するかを調べるには、ビルドの前に `npm run build:check` を実行してください。
+
+[開発とテストの手順](CONTRIBUTING.md)　｜　[3Dモデルの検証](research/3d.md)　｜　[使用データと文献](research/README.md)　｜　[第三者の素材とライブラリ](THIRD_PARTY.md)
+
+本作独自のコードとデザインについては、オープンソースライセンスを指定していません。

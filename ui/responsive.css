@@ -1,0 +1,265 @@
+@media (min-width:1700px) and (min-height:920px){
+  :root{--btn:60px;--tray:99px}
+  .clock-bar{gap:6px;padding-inline:14px}
+  .speeds button{height:36px;min-width:49px;font-size:27px}
+  .toolbar button{font-size:15px;min-width:118px}
+  .toolbar button span:first-child{height:43px}
+  .chip{font-size:17px}
+  .stat .digital{font-size:31px}
+  #day{font-size:19px}
+  #clock{font-size:29px}
+  .population{padding-inline:18px;gap:18px}
+}
+@media(max-width:1130px),(max-height:670px){
+  :root{--btn:46px;--tray:78px;--px:17px;--py:15px;--bt:16px}
+  #brand{width:188px}
+  .clock-bar{gap:1px;padding-inline:8px}
+  .when{gap:6px}
+  .when .icon{width:27px;height:27px}
+  #clock{font-size:24px;min-width:44px}
+  #day{font-size:16px}
+  .speeds button{min-width:37px;padding-inline:5px}
+  .speeds button,.playback{height:30px;font-size:22px}
+  .playback{width:31px}
+  .utility,.view-controls{gap:6px}
+  .square img{width:23px;height:24px}
+  .chip{padding-inline:13px 15px;font-size:14px}
+  .chip img{width:24px;height:25px}
+  .toolbar{gap:2px;padding:7px 7px 10px}
+  .toolbar button{width:82px;font-size:13px}
+  .toolbar button span:first-child{height:32px}
+  .toolbar button+button:before{left:-2px}
+  .stat .digital{font-size:23px}
+  .stat,.population{gap:5px}
+  .population{padding-inline:11px;gap:12px}
+  .stat img{height:20px;max-width:28px}
+  .stat .icon-brood{height:18px}
+  .zoom button{min-width:33px}
+  .zoom img{width:16px}
+}
+/* Adjacent ranges share a boundary so fractional CSS pixels keep a layout. */
+@media(max-width:954px) and (width > 905px) {
+  .population{gap:9px;padding-inline:10px}
+  .population .icon-arrow{display:none}
+  .stat .digital{font-size:21px}
+}
+@media(max-width:905px) and (width > 720px){
+  :root{--px:12px;--py:12px}
+  #brand{width:164px;top:var(--top)}
+  .chip{width:var(--btn);padding-inline:5px}
+  .chip span+span{display:none}
+  .stat .digital{font-size:21px}
+  .population{gap:10px;padding-inline:9px}
+  .population .stat:nth-child(3){display:none}
+  .toolbar button{width:71px;font-size:12px}
+  #expand{display:none}
+}
+@media(max-width:720px) and (height > 520px), (max-width:515px){
+  :root{--btn:41px;--tray:76px;--px:12px;--py:12px;--bt:13px;--aux-row:49px}
+  #brand{width:clamp(135px,38vw,178px);top:calc(var(--top) - 3px)}
+  .utility{gap:5px}
+  .chip{font-size:12px;gap:5px;padding-inline:10px}
+  .chip img{height:22px;width:20px}
+  .square img{width:21px;height:22px}
+  .clock-bar{top:calc(var(--top) + 50px);height:45px;width:min(94vw,372px);justify-content:space-between}
+  .when{gap:6px;padding-inline:2px}
+  .when .icon{width:24px;height:24px}
+  #clock{font-size:22px;min-width:38px}
+  #day{font-size:14px}
+  .divide{margin:0 1px;height:21px}
+  .playback{width:28px}
+  .playback img,#fast img{height:15px}
+  .speeds button{min-width:34px;padding:0 5px;font-size:21px;height:28px}
+  #toolbar{width:min(calc(100vw - 18px),390px)}
+  .toolbar button{width:auto;flex:1;min-width:0;font-size:clamp(11px,3.25vw,13px);letter-spacing:0}
+  .toolbar button span:first-child{height:31px}
+  .view-controls,.population{bottom:calc(var(--bottom) + var(--tray) + 9px)}
+  .population{gap:9px;height:38px;padding-inline:9px;font-size:12px;}
+  .population .icon-arrow{width:6px}
+  .stat{gap:4px}
+  .stat .digital{font-size:21px}
+  .stat img{height:18px;max-width:25px}
+  .stat .icon-brood{height:16px}
+  .view-controls{gap:5px}
+  .zoom{height:38px;padding-inline:6px}
+  .zoom button{min-width:29px}
+  .zoom img{width:14px;height:14px}
+  #scale{font-size:20px;min-width:37px}
+  #expand{width:38px;height:38px}
+  #expand img{width:17px}
+  .pop{bottom:calc(100% + 10px + var(--aux-row));}
+  #hint{bottom:calc(var(--bottom) + var(--tray) + 16px + var(--aux-row));font-size:12px}
+  #inspector:not([hidden],.up-card)~#hint{top:calc(var(--top) + 102px);bottom:auto}
+  #scent-key:not([hidden])~#inspector:not([hidden],.up-card)~#hint{top:calc(var(--top) + 149px)}
+  #scent-key,#top-notice{top:calc(var(--top) + 103px);font-size:12px;padding:5px 11px;gap:8px}
+  #inspector,#inspector.on-left{top:auto;width:min(calc(100vw - 24px),390px);bottom:calc(var(--bottom) + 85px);right:auto;left:50%;translate:-50% 0;padding:12px 17px 16px;z-index:5;}
+  #inspector .section-title{margin-bottom:5px}
+  #inspector.up-card{top:calc(var(--top) + 103px);bottom:auto}
+  #scent-key:not([hidden])~#inspector.up-card{top:calc(var(--top) + 150px)}
+  #inspector h2{font-size:16px}
+  #inspector .portrait{margin-bottom:4px;padding:5px 8px}
+  #inspector .portrait img{width:40px;height:26px}
+  #inspector .portrait>div{flex-direction:row;align-items:center;gap:8px;flex-wrap:wrap}
+  .portrait small{font-size:11px}
+  #inspector .rows{display:grid;grid-template-columns:1fr 1fr;column-gap:10px}
+  #inspector .row{gap:3px;padding:3px 0;min-height:25px}
+  #inspector .row span{font-size:10px}
+  #inspector .row strong{font-size:12px}
+  #inspector .row:has(.short-label) span{white-space:nowrap}
+  #inspector .row strong{white-space:nowrap}
+  .wide-label{display:none}
+  .short-label{display:inline}
+  #inspector .follow-buttons,#inspector .wide{margin-top:7px}
+  .follow-buttons button{padding-block:7px}
+  #inspector .row:last-child{border-bottom:1px dashed #dbbf90}
+  #inspector .rows p{grid-column:1/-1}
+}
+@media(max-width:389px){
+  :root{--px:10px}
+  .chip{width:var(--btn);padding-inline:6px}
+  .chip span+span{display:none}
+  #expand{display:none}
+  .population{gap:8px;}
+  .food-panel{padding-inline:12px}
+  .foods .choice{font-size:11px}
+  .stat .digital{font-size:20px}
+  #day{font-size:13px}
+  .when{gap:4px}
+  .when .icon{width:21px}
+  #clock{font-size:20px}
+  .speeds button{min-width:28px;font-size:20px}
+  .playback{width:25px}
+}
+@media(max-width:355px){
+  #inspector .row:has(.short-label) strong{font-size:10px}
+  #inspector .rows{grid-template-columns:auto 1fr;column-gap:8px}
+  .population .stat:nth-child(3){display:none}
+  #brand{width:128px}
+  :root{--btn:38px}
+}
+@media(max-width:720px) and (height > 520px) and (height < 660px), (max-width:515px) and (max-height:520px) {
+  #inspector,#inspector.on-left{padding:7px 14px 11px}
+  #inspector .section-title{margin-bottom:2px}
+  #inspector h2{font-size:15px}
+  #inspector .close{width:26px;height:26px}
+  #inspector .diary-open{font-size:11px;padding:4px 7px}
+  #inspector .portrait{gap:6px;padding:3px 6px;margin-bottom:2px;font-size:12px}
+  #inspector .portrait img{width:33px;height:21px}
+  #inspector .row{padding:1px 0;min-height:20px;line-height:1.4}
+  #inspector .follow-buttons,#inspector .wide{margin-top:4px}
+  #inspector .follow-buttons button,#inspector .wide{padding:6px;font-size:12px}
+  #inspector:not([hidden])~#hint{font-size:11px;padding:7px 9px}
+  #scent-key:not([hidden])~#inspector.up-card{top:calc(var(--top) + 103px)}
+  #hud:has(#inspector.up-card:not([hidden])) #scent-key{display:none}
+}
+@media(max-height:520px) and (width > 515px){
+  :root{--px:9px;--py:8px;--bt:9px;--btn:37px;--tray:60px}
+  #brand{width:136px;top:calc(var(--top) - 1px)}
+  .chip{width:var(--btn);padding-inline:6px}
+  .chip span+span{display:none}
+  .chip img,.square img{width:19px;height:19px}
+  .clock-bar{height:39px;padding-inline:8px}
+  #day{font-size:13px}
+  #clock{font-size:20px;min-width:33px}
+  .when{gap:4px}
+  .when .icon{width:22px}
+  .playback{height:auto;width:28px}
+  .playback img,#fast img{height:13px}
+  .speeds button{font-size:19px;min-width:30px;height:24px}
+  .divide{margin:2px;height:19px}
+  .toolbar button{font-size:11px;letter-spacing:0;width:69px;gap:2px}
+  .toolbar button span:first-child{height:23px}
+  .toolbar{padding:6px 6px 9px}
+  .toolbar [aria-pressed=true]{border-radius:5px}
+  .stat{gap:4px}
+  .stat .digital{font-size:20px}
+  .stat img{height:17px;max-width:24px}
+  .population{gap:8px}
+  .population .icon-arrow,.population .stat:nth-child(3){display:none}
+  .zoom button{min-width:26px}
+  #scale{font-size:19px;min-width:35px}
+  .zoom img{width:14px}
+  #expand{display:none}
+  .pop{padding:12px 17px 16px;max-height:calc(100dvh - 89px);overflow:auto;scrollbar-width:thin}
+  .env-panel,.track-panel{width:min(420px,90vw)}
+  .env-panel .choices,.env-panel .section-title:first-child{margin-block:0 5px}
+  .env-panel .weather{position:absolute;right:49px;top:9px}
+  .env-panel .weather .choice{padding:3px 6px;min-height:31px;font-size:12px}
+  .env-panel .weather img{width:20px;height:18px}
+  .env-panel .switch{padding:4px 0}
+  .env-panel p.help{padding-top:2px}
+  .env-panel label{margin-top:4px}
+  .pop h2,#inspector h2{font-size:16px}
+  #inspector{width:min(41vw,252px);top:calc(var(--top) + var(--btn) + 8px);padding:8px 13px 12px}
+  #inspector .section-title{margin-bottom:3px}
+  #inspector h2{font-size:14px}
+  #inspector .diary-open{padding:4px 6px;gap:3px;font-size:11px}
+  #inspector .diary-open img{height:14px;width:14px}
+  #inspector .close{height:24px;width:24px}
+  #inspector .row{padding:2px 0;min-height:21px}
+  #inspector .row span,#inspector .row strong{font-size:11px;line-height:1.4}
+  #inspector .portrait{padding:3px 4px;gap:6px;margin:0 0 4px;font-size:11px}
+  #inspector .portrait img{width:31px;height:21px}
+  #inspector .portrait>div{flex-direction:row;gap:6px;align-items:center;flex-wrap:wrap;}
+  #inspector .portrait small{font-size:10px}
+  #inspector .follow-buttons,#inspector .wide{margin-top:5px}
+  #inspector .follow-buttons button,#inspector .wide{font-size:12px;padding:6px}
+  #scent-key,#top-notice{top:calc(var(--top) + 45px);font-size:11px;padding:4px 8px}
+  #scent-key button{height:19px}
+  #inspector:not([hidden])~#hint{left:var(--left);translate:0 0;max-width:51vw;font-size:11px;padding:6px 10px}
+  #inspector.on-left:not([hidden])~#hint{left:auto;right:var(--right)}
+  .dialog-body{max-height:calc(100dvh - 40px)}
+}
+@media(max-height:342px) and (width > 515px) {
+  #inspector .row{min-height:18px;padding:1px 0}
+  #inspector .portrait img{display:none}
+}
+@media(max-width:940px) and (width > 720px),(max-height:520px) and (width > 515px) {
+  #hud:has(#inspector:not([hidden])) #scent-key{left:var(--left);translate:0 0}
+  #hud:has(#inspector.on-left:not([hidden])) #scent-key{left:auto;right:var(--right)}
+}
+@media(max-height:520px) and (max-width:665px) and (width > 515px){
+  #brand{width:94px;top:16px}
+  #sound{display:none}
+  .population .stat:nth-child(2){display:none}
+  .toolbar button{width:62px}
+  #scale{display:none}
+  .clock-bar{gap:0}
+  #day-icon{display:none}
+}
+@media(max-height:520px) and (max-width:515px){
+  :root{--py:7px;--btn:35px;--bt:7px;--tray:59px;--aux-row:36px}
+  #brand{width:118px;top:var(--top)}
+  .clock-bar{top:calc(var(--top) + 39px);height:37px;padding-block:5px 8px}
+  .playback,.speeds button{height:25px}
+  .toolbar{padding-block:5px 9px}
+  .toolbar button{gap:1px}
+  .toolbar button span:first-child{height:23px}
+  .population,.view-controls{bottom:calc(var(--bottom) + var(--tray) + 5px)}
+  .population,.zoom,#expand{height:32px}
+  #expand{width:34px}
+  .pop{max-height:calc(100dvh - 126px);overflow:auto;scrollbar-width:thin}
+  #inspector,#inspector.on-left{bottom:calc(var(--bottom) + 65px)}
+  #scent-key,#top-notice,#inspector.up-card,#scent-key:not([hidden])~#inspector.up-card,
+  #inspector:not([hidden],.up-card)~#hint{top:calc(var(--top) + 80px);bottom:auto}
+  #inspector .rows p{margin-top:2px}
+  #hud:has(#inspector:not([hidden])) :is(.population,.view-controls){display:none}
+  #inspector.up-card~#hint{bottom:calc(var(--bottom) + var(--tray) + 7px)}
+  #scent-key:not([hidden])~#inspector:not([hidden],.up-card)~#hint{top:calc(var(--top) + 122px)}
+}
+@media(max-height:455px) and (max-width:515px) {
+  #inspector:has(.portrait) .rows{display:none}
+  #inspector:has(.portrait){padding-block:6px 10px}
+}
+@media(max-width:720px){
+  .dialog-inner{padding:8px 11px 14px}
+  .dialog-title{margin-bottom:10px}
+  .dialog-title h2{font-size:19px}
+  #dialog{font-size:14px}
+  #dialog p{font-size:13px}
+  .settings-shortcuts button{padding:8px 5px}
+  .jump .choice{font-size:14px;padding:10px 6px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
